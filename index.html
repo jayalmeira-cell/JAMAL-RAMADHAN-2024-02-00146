@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jay Almeira | UDSM Portfolio</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #000000, #1a001f, #3b0066);
+    color: white;
+    scroll-behavior: smooth;
+}
+
+header {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1 {
+    font-size: 40px;
+    color: #c77dff;
+}
+
+header p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+section {
+    padding: 60px 20px;
+    max-width: 900px;
+    margin: auto;
+}
+
+h2 {
+    color: #c77dff;
+    margin-bottom: 20px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: 1px solid #7b2cbf;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px #7b2cbf;
+}
+
+button {
+    background: #7b2cbf;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #c77dff;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #000;
+    border-top: 1px solid #7b2cbf;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Jay Almeira</h1>
+    <p>Computer Science Student | University of Dar es Salaam</p>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+            I am a passionate Computer Science student at the University of Dar es Salaam (UDSM).
+            I focus on software development, web technologies, and problem solving using modern programming tools.
+        </p>
+        <p>
+            My goal is to build powerful, efficient and innovative digital solutions that solve real-world problems.
+            I am constantly improving my skills in programming, system design, and technology innovation.
+        </p>
+    </div>
+</section>
+
+<section id="jamal">
+    <h2>Jamal Hassan</h2>
+    <div class="card">
+        <p>
+            Jamal Hassan is a dedicated and focused individual with strong interest in technology and innovation.
+            He values clarity, simplicity, and continuous growth in everything he does.
+        </p>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="card">
+        <h3>Portfolio Website</h3>
+        <p>A modern responsive personal portfolio built using HTML, CSS and JavaScript.</p>
+        <button onclick="openProject('https://github.com/')">View Project</button>
+    </div>
+
+    <div class="card">
+        <h3>Student Management System</h3>
+        <p>A system designed to manage student records efficiently and securely.</p>
+        <button onclick="openProject('https://github.com/')">View Project</button>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Jay Almeira | UDSM Computer Science
+</footer>
+
+<script>
+function openProject(url) {
+    window.open(url, '_blank');
+}
+</script>
+
+</body>
+</html>
